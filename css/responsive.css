@@ -1,0 +1,4 @@
+/* Small screens, reduced motion and print (loaded last so it overrides) */
+@media (max-width:45rem){main{grid-template-columns:1fr;gap:2rem}header{position:static}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{:root{--bg:#fff;--ink:#000;--soft:#333;--accent:#000}#contact,.button{display:none}header{position:static}}

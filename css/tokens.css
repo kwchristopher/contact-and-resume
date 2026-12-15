@@ -1,0 +1,5 @@
+/* Color tokens for light and dark themes */
+:root{color-scheme:light;--bg:#f7f9fb;--ink:#14283a;--soft:#4d6275;--line:#cfd9e2;--accent:#1f55c4;--on:#fff;--field:#fff}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1b26;--ink:#e6eef5;--soft:#9fb3c5;--line:#2b4053;--accent:#8db2ff;--on:#0f1b26;--field:#162635}}
+:root{--req:#c01c28}
+@media (prefers-color-scheme:dark){:root{--req:#ff8a8a}}

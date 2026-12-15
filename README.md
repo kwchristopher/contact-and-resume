@@ -1,2 +1,3 @@
-# Kelton's resume repo
-Simple repo for hosting my resume and email form to contact me
+# Resume site
+
+Personal resume and contact form, hosted on GitHub Pages.

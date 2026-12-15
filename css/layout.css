@@ -1,0 +1,4 @@
+/* Two-column page structure */
+main{max-width:62rem;margin:0 auto;padding:3rem 1.25rem;display:grid;gap:3rem;grid-template-columns:minmax(0,17rem) minmax(0,1fr)}
+header{align-self:start;position:sticky;top:2rem}
+section{margin-bottom:3rem}
