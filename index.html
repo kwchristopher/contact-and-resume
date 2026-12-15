@@ -35,7 +35,7 @@
 <ul>
   <li>Designed and implemented an OAuth2/OIDC authorization server with Spring Authorization Server, supporting RFC 8693 Token Exchange, machine-to-machine and user-delegated flows, and JWKS key discovery</li>
   <li>Built multi-tenant partner authentication and provisioning with fine-grained scopes, roles, and least-privilege token restrictions</li>
-  <li>Reduced authentication token refresh traffic by about 95% by redesigning how multiple front-end applications handle expired sessions</li>
+  <li>Reduced authentication token refresh traffic by about 95% (peak hourly calls from 12,000+ to under 100) by redesigning how multiple front-end applications handle expired sessions</li>
   <li>Resolved the root causes of refresh loops and silent failures, and added automated end-to-end tests to prevent regressions</li>
 </ul>
 <h3>Service design and development</h3>
