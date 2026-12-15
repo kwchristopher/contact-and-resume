@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelton Christopher | Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f7f9fb;--ink:#14283a;--soft:#4d6275;--line:#cfd9e2;--accent:#1f55c4;--on:#fff;--field:#fff}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1b26;--ink:#e6eef5;--soft:#9fb3c5;--line:#2b4053;--accent:#8db2ff;--on:#0f1b26;--field:#162635}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "Schibsted Grotesk",system-ui,sans-serif}
+main{max-width:62rem;margin:0 auto;padding:3rem 1.25rem;display:grid;gap:3rem;grid-template-columns:minmax(0,17rem) minmax(0,1fr)}
+header{align-self:start;position:sticky;top:2rem}
+h1{font-size:3.25rem;line-height:1;font-weight:800;letter-spacing:-.03em;margin:0 0 1rem}
+h2{font-size:1.5rem;font-weight:800;margin:0 0 1rem;padding-bottom:.4rem;border-bottom:3px solid var(--ink)}
+h3{font-size:1.1rem;font-weight:500;margin:0}
+p{margin:.25rem 0 1rem}
+ul{margin:.25rem 0 1.5rem;padding-left:1.1rem}
+section{margin-bottom:3rem}
+a{color:var(--accent)}
+.meta{color:var(--soft);font-size:.95rem;margin:0}
+.button{display:inline-block;background:var(--accent);color:var(--on);border:0;border-radius:4px;padding:.75rem 1.25rem;font:500 1rem "Schibsted Grotesk",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+label{display:block;font-weight:500;margin-bottom:1rem}
+input,textarea{display:block;width:100%;margin-top:.3rem;padding:.65rem;font:inherit;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:4px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+:root{--req:#c01c28}
+@media (prefers-color-scheme:dark){:root{--req:#ff8a8a}}
+.req{color:var(--req)}
+.trap{position:absolute;left:-9999px}
+@media (max-width:45rem){main{grid-template-columns:1fr;gap:2rem}header{position:static}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{:root{--bg:#fff;--ink:#000;--soft:#333;--accent:#000}#contact,.button{display:none}header{position:static}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Kelton Christopher</h1>
+    <p>Backend Software Engineer &amp; Infrastructure</p>
+    <p class="meta">Boise, ID</p>
+    <p><a class="button" href="#contact">Send me a message</a></p>
+  </header>
+
+  <div>
+    <section>
+      <h2>About</h2>
+      <p>Backend software engineer with 5+ years of experience across identity and access management, cloud infrastructure, service design, and platform-wide migrations. Track record of leading initiatives spanning 10–30+ services at a time, from greenfield service builds to legacy system decommissioning. Deep hands-on expertise in AWS, Kubernetes, Terraform, and Java/Spring Boot.</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <h3>Software Engineer, Backend &amp; Infrastructure, ClickBank</h3>
+      <p class="meta">March 2021 to present, Boise, ID</p>
+<h3>Identity and access management</h3>
+<ul>
+  <li>Designed and implemented an OAuth2/OIDC authorization server with Spring Authorization Server, supporting RFC 8693 Token Exchange, machine-to-machine and user-delegated flows, and JWKS key discovery</li>
+  <li>Built multi-tenant partner authentication and provisioning with fine-grained scopes, roles, and least-privilege token restrictions</li>
+  <li>Cut authentication token-refresh traffic by about 95% by redesigning how multiple front-end applications handle expired sessions</li>
+  <li>Resolved the root causes of refresh loops and silent failures, and added automated end-to-end tests to prevent regressions</li>
+</ul>
+<h3>Service design and development</h3>
+<ul>
+  <li>Designed and built a standalone Java-based storefront as a greenfield project, including CloudSearch provisioning, indexer pipeline, and search and sort functionality</li>
+  <li>Built single logon and settlement API services from scratch, plus a user invitation service with expiring-link email validation</li>
+</ul>
+<h3>Security and data protection</h3>
+<ul>
+  <li>Implemented principle of least privilege on production SQS/SNS queues handling ledger transactions, statements, and authentication logs</li>
+  <li>Fixed an input sanitization vulnerability and rolled out Spring-native injection prevention across backend services</li>
+  <li>Patched critical and high-severity vulnerabilities across 20+ repositories</li>
+  <li>Led a company-wide audit and automated cleanup of unused API keys and key grants tied to disabled accounts</li>
+  <li>Led tokenization of SSN and TaxID fields via TokenEx integration and removal of PII from payees data model</li>
+  <li>Implemented IBAN encryption at rest with zero-downtime schema migrations</li>
+</ul>
+<h3>Platform modernization and migrations</h3>
+<ul>
+  <li>Migrated production services to a new Kubernetes cluster, provisioning secrets, Terraform resources, and DNS across three environments</li>
+  <li>Migrated all repositories from AWS CodeBuild/CodePipeline to GitHub Actions, standardizing staging deployment and updating build documentation and Spring Boot starter configs</li>
+  <li>Coordinated retirement of legacy organizations and users services across 15+ consuming services with zero-downtime endpoint migration</li>
+</ul>
+      <h3>Student Trainee (Information Technology), National Park Service</h3>
+      <p class="meta">May 2019 to March 2021, Boise, ID</p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <h3>Languages and frameworks</h3>
+      <p>Java 11/17/25, Spring Boot 3/4, GraphQL, REST APIs, SQL, Bash, Python</p>
+      <h3>Identity and access</h3>
+      <p>OAuth 2.0, OIDC, RBAC, Spring Security, Spring Authorization Server</p>
+      <h3>Cloud and infrastructure</h3>
+      <p>AWS (SQS, SNS, ECR, EKS, Cognito, CloudSearch, DynamoDB, Secrets Manager, CodePipeline, CodeBuild, CodeArtifact, Route 53), Terraform, Kubernetes, Helm</p>
+      <h3>Security and data</h3>
+      <p>Vulnerability remediation, PCI compliance, TokenEx PII tokenization, encryption at rest, MySQL</p>
+      <h3>CI/CD and tooling</h3>
+      <p>GitHub Actions, AWS CodePipeline, Jira, Confluence, Datadog, Splunk, TestKube</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <h3>B.S. Computer Science, Boise State University</h3>
+      <p class="meta">December 2021, Boise, ID</p>
+      <h3>B.A. Communication, Washington State University</h3>
+      <p class="meta">May 2016, Pullman, WA</p>
+    </section>
+
+    <section>
+      <h2>Interests</h2>
+      <p>Snowboarding, hiking, backpacking, saxophone</p>
+    </section>
+
+    <section id="contact">
+      <h2>Get in touch</h2>
+      <!-- Messages are delivered through Formspree -->
+      <form id="contact-form" action="https://formspree.io/f/mqpbbdbj" method="POST">
+        <label>Your name <span class="req" aria-hidden="true">*</span> <input name="name" autocomplete="name" required></label>
+        <label>Your email <span class="req" aria-hidden="true">*</span> <input type="email" name="email" autocomplete="email" required></label>
+        <label>Company <input name="company" autocomplete="organization"></label>
+        <label>Message <span class="req" aria-hidden="true">*</span> <textarea name="message" rows="5" required></textarea></label>
+        <input type="hidden" name="_subject" value="New message from your resume site">
+        <input class="trap" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="button" type="submit">Send message</button>
+        <p id="form-error" class="req" role="alert"></p>
+        <p class="meta">Fields marked with <span class="req">*</span> are required.</p>
+      </form>
+      <div id="confirmation" tabindex="-1" hidden>
+        <h3>Message sent</h3>
+        <p>Thanks for reaching out. Your message is on its way.</p>
+      </div>
+    </section>
+  </div>
+</main>
+<script>
+const form = document.getElementById('contact-form');
+form.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const button = form.querySelector('button');
+  const error = document.getElementById('form-error');
+  const data = new FormData(form);
+  button.disabled = true;
+  error.textContent = '';
+  try {
+    const response = await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+    if (!response.ok) throw new Error(response.status);
+    form.hidden = true;
+    const done = document.getElementById('confirmation');
+    done.hidden = false;
+    done.focus();
+  } catch {
+    error.textContent = 'Your message didn’t send. Please try again.';
+    button.disabled = false;
+  }
+});
+</script>
+</body>
+</html>
